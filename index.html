@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101827"><meta name="description" content="A private, offline-first career roadmap and progress tracker.">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
+  <title>Japan Career Tracker</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-icon">航</div><div><strong>Career Compass</strong><small>JAPAN ROADMAP</small></div></div>
+    <nav aria-label="Main navigation">
+      <button class="nav active" data-view="overview">▦ <span>Overview</span></button>
+      <button class="nav" data-view="roadmap">☷ <span>Learning roadmap</span></button>
+      <button class="nav" data-view="daily">◷ <span>Daily routine</span></button>
+      <button class="nav" data-view="growth">✦ <span>Life & creativity</span></button>
+      <button class="nav" data-view="courses">▤ <span>Courses</span></button>
+      <button class="nav" data-view="projects">◇ <span>Projects</span></button>
+    </nav>
+    <div class="sidebar-bottom"><span class="local-dot"></span><span>Stored on this device</span></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><div><div class="eyebrow">YOUR PERSONAL LEARNING SPACE</div><h1 id="page-title">Overview</h1></div><div class="top-actions"><span class="offline-pill">● Offline ready</span><button id="export-btn" class="secondary small">Export backup</button><label class="secondary small import-label">Import backup<input id="import-file" type="file" accept="application/json" hidden></label></div></header>
+    <section id="view-overview" class="view">
+      <div class="hero"><div><div class="eyebrow light">ONE STEP CLOSER, EVERY DAY</div><h2>Build your skills.<br>Build your future in Japan.</h2><p>A practical roadmap from your current foundations to backend, cloud and AI engineering.</p><button class="primary" data-go="roadmap">Continue your roadmap <span>→</span></button></div><div class="hero-mark">日本</div></div>
+      <div class="stats"><article class="stat"><span>ROADMAP COMPLETE</span><strong id="overall-percent">0%</strong><div class="progress"><i id="overall-bar"></i></div><small id="task-count">0 of 48 tasks completed</small></article><article class="stat"><span>DAILY HABITS</span><strong id="habit-count">0/9</strong><small>Habits checked today</small></article><article class="stat"><span>PROJECTS</span><strong id="project-count">0/3</strong><small>Projects completed</small></article></div>
+      <div class="section-head"><div><div class="eyebrow">YOUR NEXT STEPS</div><h3>Roadmap at a glance</h3></div><button class="text-button" data-go="roadmap">View full roadmap →</button></div>
+      <div id="overview-months" class="month-grid"></div>
+      <div class="privacy-note"><span>🔒</span><div><strong>Your data stays yours.</strong><p>This app saves progress in your browser on this device. It does not send your information to a server. Export a backup occasionally so you can restore it later.</p></div></div>
+    </section>
+    <section id="view-roadmap" class="view hidden"><div class="intro"><h2>Your learning roadmap</h2><p>Work through the months in order. Tick a task when you can actually do it—not just after watching a video.</p></div><div id="roadmap-list" class="roadmap-list"></div></section>
+    <section id="view-daily" class="view hidden"><div class="intro"><h2>Daily habits</h2><p>Small, consistent sessions add up. Your daily checklist resets automatically when the date changes.</p></div><div class="daily-card" style="margin-bottom:16px"><div class="eyebrow">SUGGESTED WEEKDAY TIMETABLE</div><h3>A balanced 4–5 hour learning day</h3><div class="schedule">
+      <div><b>6:30</b><span>Wake up, water, sunlight; no scrolling</span></div><div><b>7:00</b><span>Gym / workout (45–60 min)</span></div><div><b>8:00</b><span>Breakfast and get ready</span></div><div><b>9:00</b><span>College / classes / responsibilities</span></div><div><b>17:00</b><span>Deep technical learning + project work</span></div><div><b>19:00</b><span>Dinner and break</span></div><div><b>20:00</b><span>DSA (45 min) + Japanese (30–45 min)</span></div><div><b>21:30</b><span>English speaking or video practice (20 min)</span></div><div><b>22:00</b><span>Anime / relax (up to 45–60 min)</span></div><div><b>23:00</b><span>Journal, phone away, sleep</span></div></div><p class="tip">Adjust this around your college timetable and commute. Protect sleep first; don't force a 6:30 wake-up if it cuts your sleep short.</p></div>
+      <div class="daily-card"><div class="daily-top"><div><div class="eyebrow">TODAY'S CHECKLIST</div><h3 id="today-date"></h3></div><strong id="daily-percent">0%</strong></div><div class="progress"><i id="daily-bar"></i></div><div id="habits" class="habit-list"></div><div class="tip">💡 During VTU exam weeks, reduce the time target rather than abandoning the habit completely.</div></div></section>
+    <section id="view-growth" class="view hidden"><div class="intro"><h2>Life, communication & creativity</h2><p>Build a balanced life alongside your engineering career. Consistency beats intensity.</p></div>
+      <div class="growth-grid">
+        <article class="daily-card"><div class="eyebrow">COMMUNICATION PRACTICE</div><h3>Speak clearly and naturally</h3><p>Inspired by the relaxed, confident communication style you admire. Build your own voice.</p><ul class="guidance"><li>Record a 2-minute English explanation daily.</li><li>Tell one small story: what happened, why it mattered, what you learned.</li><li>Watch it once and improve only one thing: pace, clarity or eye contact.</li><li>Practise listening and responding—not memorising fancy words.</li></ul></article>
+        <article class="daily-card"><div class="eyebrow">VIDEO CREATION</div><h3>Learn to make thoughtful vlogs</h3><p>Start with your phone. You do not need a camera, paid software or gear.</p><ul class="guidance"><li>Weeks 1–2: framing, stable shots, natural light and composition.</li><li>Weeks 3–4: shot variety, B-roll and recording clean audio.</li><li>Month 2: editing, pacing, music levels, captions and storytelling.</li><li>Month 3: make one 1–3 minute mini-vlog each week.</li></ul><p><strong>Free tools:</strong> Kdenlive or Shotcut on Ubuntu; Android camera and a free editor on your phone.</p></article>
+        <article class="daily-card"><div class="eyebrow">MENTAL WELLBEING</div><h3>Protect your energy</h3><ul class="guidance"><li>Keep a consistent sleep and wake time; aim for 7–9 hours.</li><li>Get daylight and a short walk most days.</li><li>Write 3 lines at night: a win, a worry, tomorrow's priority.</li><li>Take short breaks; avoid turning missed habits into guilt.</li><li>Keep one lighter day each week.</li></ul></article>
+        <article class="daily-card"><div class="eyebrow">SCREEN-TIME BOUNDARIES</div><h3>Use your phone intentionally</h3><ul class="guidance"><li>Keep Instagram off the home screen and disable non-essential notifications.</li><li>Choose two short social-media windows instead of random checking.</li><li>No phone for the first 30 minutes after waking or last 30 minutes before bed.</li><li>Use that freed time for filming, editing, reading or a walk.</li></ul></article>
+      </div>
+    </section>
+    <section id="view-courses" class="view hidden"><div class="intro"><h2>Course library</h2><p>Use these courses as structured guides. Build a small project alongside every course.</p></div><div id="course-list" class="course-grid"></div></section>
+    <section id="view-projects" class="view hidden"><div class="intro"><h2>Portfolio projects</h2><p>Your projects are proof that you can build and explain real software.</p></div><div id="project-list" class="project-grid"></div></section>
+    <footer>Career Compass · Free, offline-first and local to this device</footer>
+  </main>
+  <script src="app.js"></script>
+</body></html>
